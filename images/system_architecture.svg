@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<rect width="1000" height="500" fill="#f7fafc"/>
+<text x="500" y="45" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#17324d">IoT Smart Agriculture Architecture</text>
+
+<g font-family="Arial" text-anchor="middle" stroke="#2d6a8a" stroke-width="2">
+<rect x="35" y="160" width="180" height="120" rx="14" fill="#e2f2e8"/>
+<text x="125" y="205" fill="#17324d" stroke="none" font-size="21">Sensors</text>
+<text x="125" y="240" fill="#17324d" stroke="none" font-size="15">Soil / DHT22 / LDR</text>
+
+<rect x="275" y="160" width="150" height="120" rx="14" fill="#e3efff"/>
+<text x="350" y="215" fill="#17324d" stroke="none" font-size="23">ESP32</text>
+<text x="350" y="245" fill="#17324d" stroke="none" font-size="15">Controller</text>
+
+<rect x="485" y="160" width="180" height="120" rx="14" fill="#fff1d6"/>
+<text x="575" y="205" fill="#17324d" stroke="none" font-size="20">Wi-Fi / MQTT</text>
+<text x="575" y="240" fill="#17324d" stroke="none" font-size="15">Communication</text>
+
+<rect x="730" y="80" width="230" height="120" rx="14" fill="#eee7ff"/>
+<text x="845" y="125" fill="#17324d" stroke="none" font-size="21">Dashboard</text>
+<text x="845" y="160" fill="#17324d" stroke="none" font-size="15">Monitoring / Analytics</text>
+
+<rect x="730" y="280" width="230" height="120" rx="14" fill="#ffe8e5"/>
+<text x="845" y="325" fill="#17324d" stroke="none" font-size="21">Rule Engine</text>
+<text x="845" y="360" fill="#17324d" stroke="none" font-size="15">Irrigation Decision</text>
+
+<path d="M215 220 H275 M425 220 H485 M665 200 L730 140 M665 240 L730 340" fill="none" stroke="#2d6a8a" stroke-width="4"/>
+<path d="M265 212 L275 220 L265 228 M475 212 L485 220 L475 228" fill="none" stroke="#2d6a8a" stroke-width="3"/>
+</g>
+
+<text x="500" y="460" text-anchor="middle" font-family="Arial" font-size="15" fill="#526579">Proposed design — software simulation only</text>
+</svg>
