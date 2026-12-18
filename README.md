@@ -39,43 +39,28 @@ Note: This is a software-based simulation. Physical ESP32 hardware, real sensors
 - GitHub
 - Streamlit Community Cloud
 
-📸 Project Screenshots
+## 📸 Project Screenshots
 
-1. Main Dashboard Overview
+### 1. Screenshot 1
+![Screenshot 1](images/IMG_20261218_113314.jpg)
 
-![Main Dashboard](images/dashboard-overview.png)
+### 2. Screenshot 2
+![Screenshot 2](images/IMG_20261218_113342.jpg)
 
-2. Sensor Monitoring
+### 3. Screenshot 3
+![Screenshot 3](images/IMG_20261218_113422.jpg)
 
-![Sensor Monitoring](images/sensor-monitoring-1.png)
+### 4. Screenshot 4
+![Screenshot 4](images/IMG_20261218_113440.jpg)
 
-3. Sensor Readings
+### 5. Screenshot 5
+![Screenshot 5](images/IMG_20261218_113500.jpg)
 
-![Sensor Readings](images/sensor-monitoring-2.png)
+### 6. Screenshot 6
+![Screenshot 6](images/IMG_20261218_113514.jpg)
 
-4. Simulated MQTT Demonstration
-
-![MQTT Demonstration](images/mqtt-demonstration.png)
-
-5. Irrigation Automation and Rules
-
-![Irrigation Automation](images/irrigation-automation.png)
-
-6. Data Visualization Dashboard
-
-![Data Visualization](images/data-visualization.png)
-
-The dashboard includes:
-
-- Soil moisture trend
-- Temperature vs humidity
-- Pump state timeline
-- Estimated water usage
-
-7. Validation and Performance Testing
-
-![Validation Testing](images/validation-testing.png)
-
+### 7. Screenshot 7
+![Screenshot 7](images/IMG_20261218_114351.jpg)
 The validation section demonstrates calculated comparisons and estimated performance indicators. These calculations do not represent independently verified physical hardware tests.
 
 ⚙️ Key Features
