@@ -1,0 +1,35 @@
+IoT-Enabled Smart Agriculture Monitoring System
+
+PRIMARY APPLICATION:
+main.py
+
+DEPENDENCIES:
+requirements.txt
+
+DOCUMENTATION:
+README.md
+
+DASHBOARD:
+dashboard/dashboard.py
+
+PYTHON SIMULATION:
+python_simulation/sensor_simulator.py
+python_simulation/irrigation_logic.py
+python_simulation/logger.py
+python_simulation/run_simulation.py
+
+SAMPLE DATA:
+data/sensor_log.csv
+outputs/sample_sensor_log.csv
+
+DIAGRAMS:
+images/system_architecture.svg
+images/circuit_overview.svg
+
+RUN THE DASHBOARD:
+pip install -r requirements.txt
+streamlit run main.py
+
+NOTE:
+Sensor readings and pump operations are simulated.
+Physical hardware and cloud integrations are not connected.
