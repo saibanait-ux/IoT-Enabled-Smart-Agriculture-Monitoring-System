@@ -1,179 +1,112 @@
 🌱 IoT-Enabled Smart Agriculture Monitoring System
 
+An interactive Smart Agriculture Monitoring System demonstrating IoT sensor monitoring, irrigation automation logic, simulated MQTT communication, and data visualization using Python and Streamlit.
+
+🚀 Live Demo
+
+Explore the deployed interactive application:
+
+🔗 https://iot-enabled-smart-agriculture-monitoring-system-5qmkpojdyhiqn7.streamlit.app/
+
+Open the live dashboard to explore simulated sensor readings, irrigation decisions, data visualization, and validation calculations.
+
 📌 Project Overview
 
-The IoT-Enabled Smart Agriculture Monitoring System is a Python-based smart farming project designed to demonstrate how Internet of Things (IoT) technology can improve agricultural monitoring, irrigation management, and resource utilization.
+Agriculture depends on efficient water management and continuous monitoring of environmental conditions.
 
-The project simulates environmental sensor readings, monitors soil conditions, applies irrigation automation rules, and displays sensor information through an interactive Streamlit dashboard.
+This project demonstrates how an IoT-based smart agriculture solution can help monitor soil moisture, temperature, humidity, and light conditions while applying irrigation decision rules.
 
-It also documents a proposed ESP32-based IoT architecture, MQTT communication, cloud analytics, hardware deployment, advanced extensions, and system validation procedures.
+The application is developed using Python and Streamlit. It provides an interactive simulation of a smart agriculture monitoring system.
 
-Note: The current implementation is a software simulation. Physical sensors, ESP32 hardware, MQTT broker, cloud services, and water pump are not connected.
-
----
+Note: This is a software-based simulation. Physical ESP32 hardware, real sensors, a live MQTT broker, and cloud IoT services are not connected.
 
 🎯 Project Objectives
 
-- Monitor soil moisture and environmental conditions.
-- Simulate temperature, humidity, and light sensor readings.
-- Demonstrate an ESP32-based IoT architecture.
-- Implement rule-based irrigation automation.
-- Visualize sensor data using an interactive dashboard.
-- Maintain sensor history and export data as CSV.
-- Demonstrate performance validation calculations.
-- Explore advanced smart agriculture technologies.
-
----
-
-🏗️ System Architecture
-
-Soil Moisture Sensor
-DHT22 Temperature & Humidity
-LDR Light Sensor
-        |
-        v
-      ESP32
-        |
-        v
-   Wi-Fi / MQTT
-        |
-        v
- Cloud / Data Layer
-        |
-        v
- Dashboard + Rule Engine
-        |
-        v
-    Relay Module
-        |
-        v
-     Water Pump
-
-The architecture represents the proposed real-world system design. The current Python application simulates the sensor monitoring and irrigation decision-making processes.
-
----
+- Demonstrate smart agriculture monitoring concepts.
+- Simulate environmental sensor readings.
+- Apply rule-based irrigation automation.
+- Demonstrate MQTT-style JSON sensor messages.
+- Visualize sensor readings using interactive charts.
+- Explore validation and performance calculations.
+- Understand how IoT concepts can support precision agriculture.
 
 🛠️ Technologies Used
 
-Technology| Purpose
-Python| Programming and sensor simulation
-Streamlit| Interactive web dashboard
-Pandas| Data handling and analysis
-Plotly| Data visualization
-GitHub| Project hosting and version control
-ESP32| Proposed IoT microcontroller
-MQTT| Proposed communication protocol
-ThingSpeak / AWS IoT| Future cloud integration
+- Python
+- Streamlit
+- Pandas
+- Plotly
+- GitHub
+- Streamlit Community Cloud
 
----
+📸 Project Screenshots
 
-✨ Project Features
+1. Main Dashboard Overview
 
-1. Architecture and Component Design
+"Main Dashboard" (images/dashboard-overview.png)
 
-- IoT system architecture.
-- ESP32 microcontroller design.
-- Soil moisture, DHT22, and LDR sensors.
-- Relay-based irrigation control concept.
+2. Sensor Monitoring
 
-2. Wiring and Safety
+"Sensor Monitoring" (images/sensor-monitoring-1.png)
 
-- ESP32 GPIO pin configuration.
-- Sensor wiring documentation.
-- Relay connection concept.
-- Electrical safety considerations.
+3. Sensor Readings
 
-3. ESP32 Firmware Design
+"Sensor Readings" (images/sensor-monitoring-2.png)
 
-- Sensor pin configuration.
-- Wi-Fi connectivity concept.
-- MQTT topic structure.
-- JSON sensor data format.
+4. Simulated MQTT Demonstration
 
-4. Sensor Monitoring and MQTT Demonstration
+"MQTT Demonstration" (images/mqtt-demonstration.png)
 
-- Simulated sensor data generation.
-- Temperature and humidity monitoring.
-- Soil moisture and light readings.
-- JSON-formatted sensor messages.
+5. Irrigation Automation and Rules
 
-Example MQTT topics:
+"Irrigation Automation" (images/irrigation-automation.png)
 
-farm/node1/data
-farm/node1/status
-farm/node1/command
+6. Data Visualization Dashboard
 
-5. Cloud Analytics and Data Logging
+"Data Visualization" (images/data-visualization.png)
 
-- Sensor data history.
-- CSV data export.
-- Data analytics concepts.
-- Future ThingSpeak and AWS IoT integration.
+The dashboard includes:
 
-6. Irrigation Automation
+- Soil moisture trend
+- Temperature vs humidity
+- Pump state timeline
+- Estimated water usage
 
-The system demonstrates automatic and manual irrigation control using configurable conditions.
+7. Validation and Performance Testing
 
-Example irrigation rule:
+"Validation Testing" (images/validation-testing.png)
 
-if soil < 1500 and light > 500:
-    pump = "ON"
-else:
-    pump = "OFF"
+The validation section demonstrates calculated comparisons and estimated performance indicators. These calculations do not represent independently verified physical hardware tests.
 
-Additional conditions include irrigation scheduling and simulated rain forecasts.
+⚙️ Key Features
 
-7. Data Visualization Dashboard
+1. Sensor Monitoring
 
-The Streamlit dashboard displays:
+Displays simulated temperature, humidity, soil moisture, and light readings.
 
-- Soil moisture trends.
-- Temperature and humidity.
-- Pump activity timeline.
-- Estimated water consumption.
-- Historical sensor readings.
-- Downloadable CSV records.
+2. MQTT Demonstration
 
-8. Hardware Enclosure and Deployment
+Displays sensor information in a simulated MQTT-style JSON message format.
 
-Proposed field deployment considerations:
+3. Irrigation Automation
 
-- IP65 weather-resistant enclosure.
-- Cable protection and sealing.
-- Desiccant for moisture control.
-- Protected sensor wiring.
-- Suitable battery and power management.
+Demonstrates automatic and manual pump operating modes, soil moisture thresholds, scheduling, and simulated rain conditions.
 
-9. Advanced Expansion Ideas
+4. Data Visualization
 
-Possible future extensions:
+Displays interactive charts for sensor trends, environmental conditions, pump state, and estimated water usage.
 
-- pH sensor for soil acidity monitoring.
-- EC sensor for electrical conductivity.
-- Ultrasonic sensor for water tank monitoring.
-- LoRa for long-range communication.
-- ESP-NOW for communication between ESP devices.
-- TinyML for crop-health classification.
+5. Validation and Performance Testing
 
-10. Validation and Performance Testing
+Provides example calculations for soil moisture accuracy, humidity accuracy, relay duration, and battery backup runtime.
 
-The application demonstrates calculations for:
+6. Advanced Expansion Ideas
 
-Test| Purpose
-Soil Moisture Accuracy| Compare readings with a handheld reference meter
-Humidity Accuracy| Compare readings with a reference weather station
-Relay ON Duration| Compare programmed duration with a manual timer
-Battery Backup| Estimate operating time using battery capacity and current
-
-The soil moisture demonstration uses a selected ±10% relative-error target.
-
-These are validation calculations, not verified physical test results.
-
----
+Explores possible future improvements such as pH and EC monitoring, ultrasonic tank-level monitoring, LoRa, ESP-NOW, and TinyML-based crop health classification.
 
 📂 Project Structure
 
-IoT-Enabled-Smart-Agriculture/
+IoT-Enabled-Smart-Agriculture-Monitoring-System/
 │
 ├── main.py
 ├── README.md
@@ -188,8 +121,13 @@ IoT-Enabled-Smart-Agriculture/
 │   └── sensor_log.csv
 │
 ├── images/
-│   ├── system_architecture.svg
-│   └── circuit_overview.svg
+│   ├── dashboard-overview.png
+│   ├── sensor-monitoring-1.png
+│   ├── sensor-monitoring-2.png
+│   ├── mqtt-demonstration.png
+│   ├── irrigation-automation.png
+│   ├── data-visualization.png
+│   └── validation-testing.png
 │
 ├── outputs/
 │   └── sample_sensor_log.csv
@@ -200,119 +138,69 @@ IoT-Enabled-Smart-Agriculture/
     ├── logger.py
     └── run_simulation.py
 
----
+💻 Installation and Setup
 
-▶️ Installation and Execution
+Clone the repository:
 
-Step 1: Clone the Repository
+git clone https://github.com/saibanait-ux/IoT-Enabled-Smart-Agriculture-Monitoring-System.git
 
-git clone https://github.com/saibanait-ux/IoT-Enabled-Smart-Agriculture.git
+Move into the project directory:
 
-Step 2: Install Dependencies
+cd IoT-Enabled-Smart-Agriculture-Monitoring-System
+
+Install the dependencies:
 
 pip install -r requirements.txt
 
-Step 3: Run the Streamlit Dashboard
+Run the Streamlit application:
 
 streamlit run main.py
 
-Step 4: Run the Python Simulation
-
-cd python_simulation
-python run_simulation.py
-
----
-
 ☁️ Deployment
 
-The Streamlit dashboard can be deployed using Streamlit Community Cloud.
+The application is deployed using Streamlit Community Cloud and connected to the GitHub repository.
 
-1. Upload the project to GitHub.
-2. Open Streamlit Community Cloud.
-3. Connect your GitHub repository.
-4. Select the repository branch.
-5. Set the main application file to "main.py".
-6. Deploy the application.
+Live Application:
 
----
+https://iot-enabled-smart-agriculture-monitoring-system-5qmkpojdyhiqn7.streamlit.app/
 
-📊 Sample Sensor Data
+🌾 Potential Applications
 
-Parameter| Example Value
-Temperature| 29.5 °C
-Humidity| 64%
-Soil ADC| 1720
-Light ADC| 2100
-Soil Moisture| 34.1%
-Pump Status| OFF
+- Smart irrigation demonstrations.
+- Polyhouse and nursery automation concepts.
+- Precision agriculture learning.
+- Agricultural training and educational projects.
+- Environmental monitoring demonstrations.
 
-These are illustrative sample readings generated for demonstration.
+🔮 Future Improvements
 
----
+- Connect real ESP32 hardware and sensors.
+- Implement actual MQTT communication.
+- Integrate ThingSpeak or AWS IoT.
+- Add real-time cloud data storage.
+- Integrate pH and EC sensors.
+- Add water tank-level monitoring.
+- Explore TinyML-based crop health classification.
 
-🌍 Real-World Applications
+⚠️ Current Project Limitations
 
-- Polyhouse and nursery automation.
-- Smart irrigation for drip systems.
-- Remote soil monitoring.
-- Precision farming.
-- Agricultural training laboratories.
-- University IoT demonstrations.
+This project currently operates in simulation mode.
 
-🏭 Industry Context
-
-Companies working in related agricultural technology areas include:
-
-- John Deere
-- Bosch AgriTech
-- CropX
-
-These companies provide examples of industry interest in connected agricultural monitoring and precision farming. This student project is independent and is not affiliated with these companies.
-
----
-
-⚠️ Project Limitations
-
-- No physical ESP32 or sensors are connected.
-- MQTT communication is not connected to a real broker.
-- No live cloud storage is configured.
-- Rain forecast information is simulated.
-- Pump and relay operations are simulated.
-- Sensor history is session-based.
-- Water consumption is estimated, not physically measured.
-- No trained TinyML model is included.
-- Hardware accuracy and battery runtime have not been physically tested.
-
----
-
-🚀 Future Improvements
-
-- Integrate real ESP32 hardware.
-- Connect physical soil moisture and environmental sensors.
-- Implement live MQTT communication.
-- Add persistent database storage.
-- Integrate a live weather API.
-- Add water-flow and tank-level sensors.
-- Implement battery monitoring.
-- Train and deploy a TinyML crop-health model.
-- Conduct real-world field testing.
-
----
-
-📌 Project Status
-
-Completed: Software simulation, dashboard, irrigation decision logic, data visualization, project documentation, and validation calculations covering all 10 project stages.
-
-Future Work: Physical hardware integration, live IoT communication, cloud connectivity, and real-world performance testing.
-
----
+- Sensor readings are generated through software.
+- MQTT messages are demonstrations, not live broker communication.
+- Pump operations are simulated.
+- Cloud analytics services are not connected.
+- Historical readings are maintained within the application's session.
+- Validation results are calculations, not physical test results.
 
 👨‍💻 Author
 
-Sai Devendra Banait
+Sai Banait
 
-GitHub: "saibanait-ux" (https://github.com/saibanait-ux)
+GitHub: https://github.com/saibanait-ux
 
-Project Domain: Internet of Things | Python | Smart Agriculture | Data Analytics | Automation
+---
 
-⭐ If you find this project interesting, consider giving the repository a star.
+⭐ If you find this project interesting, feel free to explore the repository and try the live dashboard.
+
+Live Demo: https://iot-enabled-smart-agriculture-monitoring-system-5qmkpojdyhiqn7.streamlit.app/
