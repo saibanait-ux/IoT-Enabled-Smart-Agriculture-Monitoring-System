@@ -1,0 +1,13 @@
+"""
+Optional dashboard entry-point reference.
+
+The main Streamlit application is main.py
+in the root of the repository.
+
+Run from the repository root:
+
+streamlit run main.py
+"""
+
+print("The primary dashboard is main.py in the repository root.")
+print("Run: streamlit run main.py")
