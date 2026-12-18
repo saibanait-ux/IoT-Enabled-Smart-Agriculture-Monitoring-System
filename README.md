@@ -43,27 +43,27 @@ Note: This is a software-based simulation. Physical ESP32 hardware, real sensors
 
 1. Main Dashboard Overview
 
-"Main Dashboard" (images/dashboard-overview.png)
+![Main Dashboard](images/dashboard-overview.png)
 
 2. Sensor Monitoring
 
-"Sensor Monitoring" (images/sensor-monitoring-1.png)
+![Sensor Monitoring](images/sensor-monitoring-1.png)
 
 3. Sensor Readings
 
-"Sensor Readings" (images/sensor-monitoring-2.png)
+![Sensor Readings](images/sensor-monitoring-2.png)
 
 4. Simulated MQTT Demonstration
 
-"MQTT Demonstration" (images/mqtt-demonstration.png)
+![MQTT Demonstration](images/mqtt-demonstration.png)
 
 5. Irrigation Automation and Rules
 
-"Irrigation Automation" (images/irrigation-automation.png)
+![Irrigation Automation](images/irrigation-automation.png)
 
 6. Data Visualization Dashboard
 
-"Data Visualization" (images/data-visualization.png)
+![Data Visualization](images/data-visualization.png)
 
 The dashboard includes:
 
@@ -74,7 +74,7 @@ The dashboard includes:
 
 7. Validation and Performance Testing
 
-"Validation Testing" (images/validation-testing.png)
+![Validation Testing](images/validation-testing.png)
 
 The validation section demonstrates calculated comparisons and estimated performance indicators. These calculations do not represent independently verified physical hardware tests.
 
